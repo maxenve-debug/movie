@@ -1176,5 +1176,31 @@ const movies = [
       "images/gallery/tangled2010-8.png",
       "images/gallery/tangled2010-9.png"
     ]
+  },
+  {
+    id: "back-to-the-future-part-iii",
+    title: "Back to the Future Part III",
+    titleLogo: "images/logo/bttfpiii1990.png",
+    language: "English",
+    year: 1990,
+    poster: "images/posters/bttfpiii1990.png",
+    backdrop: "images/overlays/bttfpiii1990.png",
+    themeColor: "#c93f14",
+    synopsis: "Marty travels back to 1885 to the Old West where Dr Emmett has fallen madly in love with a local schoolteacher. Marty must get him out of the wild West in order to save him from a premature end.",
+    genres: ["Sci-Fi", "Adventure", "Western"],
+    director: "Robert Zemeckis",
+    runtime: "119 minutes",
+    rating: 8.5,
+    gallery: [
+      "images/gallery/bttfpiii1990-1.png",
+      "images/gallery/bttfpiii1990-2.png",
+      "images/gallery/bttfpiii1990-3.png",
+      "images/gallery/bttfpiii1990-4.png",
+      "images/gallery/bttfpiii1990-5.png",
+      "images/gallery/bttfpiii1990-6.png",
+      "images/gallery/bttfpiii1990-7.png",
+      "images/gallery/bttfpiii1990-8.png",
+      "images/gallery/bttfpiii1990-9.png"
+    ]
   }
 ];
