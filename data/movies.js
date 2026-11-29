@@ -1202,5 +1202,31 @@ const movies = [
       "images/gallery/bttfpiii1990-8.png",
       "images/gallery/bttfpiii1990-9.png"
     ]
+  },
+  {
+    id: "#alive",
+    title: "#Alive",
+    titleLogo: "images/logo/#alive2020.png",
+    language: "Korean",
+    year: 2020,
+    poster: "images/posters/#alive2020.png",
+    backdrop: "images/overlays/#alive2020.png",
+    themeColor: "#2d5593",
+    synopsis: "As a grisly virus rampages a city, a lone man stays locked inside his apartment, digitally cut off from seeking help and desperate to find a way out.",
+    genres: ["Action", "Horror", "Sci-Fi"],
+    director: "Cho Il",
+    runtime: "98 minutes",
+    rating: 8.4,
+    gallery: [
+      "images/gallery/#alive2020-1.png",
+      "images/gallery/#alive2020-2.png",
+      "images/gallery/#alive2020-3.png",
+      "images/gallery/#alive2020-4.png",
+      "images/gallery/#alive2020-5.png",
+      "images/gallery/#alive2020-6.png",
+      "images/gallery/#alive2020-7.png",
+      "images/gallery/#alive2020-8.png",
+      "images/gallery/#alive2020-9.png"
+    ]
   }
 ];
