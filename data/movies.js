@@ -1358,5 +1358,31 @@ const movies = [
       "images/gallery/bbbn2025-8.png",
       "images/gallery/bbbn2025-9.png"
     ]
+  },
+  {
+    id: "the-umbrella-academy",
+    title: "The Umbrella Academy",
+    titleLogo: "images/logo/tua2019.png",
+    language: "English",
+    year: 2019,
+    poster: "images/posters/tua2019.png",
+    backdrop: "images/overlays/tua2019.png",
+    themeColor: "#4d2d14",
+    synopsis: "A family of former child heroes, now grown apart, must reunite to continue to protect the world.",
+    genres: ["Adventure", "Action", "Comedy"],
+    creator: "Steve Blackman, Gabriel Bá",
+    runtime: "4 Seasons",
+    rating: 7.8,
+    gallery: [
+      "images/gallery/tua2019-1.png",
+      "images/gallery/tua2019-2.png",
+      "images/gallery/tua2019-3.png",
+      "images/gallery/tua2019-4.png",
+      "images/gallery/tua2019-5.png",
+      "images/gallery/tua2019-6.png",
+      "images/gallery/tua2019-7.png",
+      "images/gallery/tua2019-8.png",
+      "images/gallery/tua2019-9.png"
+    ]
   }
 ];
