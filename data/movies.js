@@ -1332,5 +1332,31 @@ const movies = [
       "images/gallery/tpobaw2012-8.png",
       "images/gallery/tpobaw2012-9.png"
     ]
+  },
+  {
+    id: "blood-brothers-bara-naga",
+    title: "Blood Brothers: Bara Naga",
+    titleLogo: "images/logo/bbbn2025.png",
+    language: "Malay",
+    year: 2025,
+    poster: "images/posters/bbbn2025.png",
+    backdrop: "images/overlays/bbbn2025.png",
+    themeColor: "#67181b",
+    synopsis: "Elite bodyguard Ariff finds himself in a deadly showdown when he is framed for a crime and his best friend Ghaz turns into his fiercest adversary.",
+    genres: ["Crime", "Action", "Drama"],
+    director: "Abhilash Chandra, Syafiq Yusof",
+    runtime: "129 minutes",
+    rating: 7.7,
+    gallery: [
+      "images/gallery/bbbn2025-1.png",
+      "images/gallery/bbbn2025-2.png",
+      "images/gallery/bbbn2025-3.png",
+      "images/gallery/bbbn2025-4.png",
+      "images/gallery/bbbn2025-5.png",
+      "images/gallery/bbbn2025-6.png",
+      "images/gallery/bbbn2025-7.png",
+      "images/gallery/bbbn2025-8.png",
+      "images/gallery/bbbn2025-9.png"
+    ]
   }
 ];
