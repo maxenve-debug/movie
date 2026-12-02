@@ -1254,5 +1254,31 @@ const movies = [
       "images/gallery/sfh2019-8.png",
       "images/gallery/sfh2019-9.png"
     ]
+  },
+  {
+    id: "cinderella",
+    title: "Cinderella",
+    titleLogo: "images/logo/cinderella1950.png",
+    language: "English",
+    year: 1950,
+    poster: "images/posters/cinderella1950.png",
+    backdrop: "images/overlays/cinderella1950.png",
+    themeColor: "#767d8d",
+    synopsis: "When Cinderella's dream of attending the Royal Ball and meeting the Grand Duke is hindered by her cruel stepmother, she gets some astounding help from her Fairy Godmother.",
+    genres: ["Fantasy", "Musical"],
+    director: "Clyde Geronimi, Wilfred Jackson, Hamilton Luske",
+    runtime: "74 minutes",
+    rating: 8.1,
+    gallery: [
+      "images/gallery/cinderella1950-1.png",
+      "images/gallery/cinderella1950-2.png",
+      "images/gallery/cinderella1950-3.png",
+      "images/gallery/cinderella1950-4.png",
+      "images/gallery/cinderella1950-5.png",
+      "images/gallery/cinderella1950-6.png",
+      "images/gallery/cinderella1950-7.png",
+      "images/gallery/cinderella1950-8.png",
+      "images/gallery/cinderella1950-9.png"
+    ]
   }
 ];
