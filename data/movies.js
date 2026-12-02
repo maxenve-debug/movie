@@ -1280,5 +1280,31 @@ const movies = [
       "images/gallery/cinderella1950-8.png",
       "images/gallery/cinderella1950-9.png"
     ]
+  },
+  {
+    id: "light-shop",
+    title: "Light Shop",
+    titleLogo: "images/logo/lightshop2024.png",
+    language: "Korean",
+    year: 2024,
+    poster: "images/posters/lightshop2024.png",
+    backdrop: "images/overlays/lightshop2024.png",
+    themeColor: "#964d20",
+    synopsis: "In a mysterious shop that sells lamps, the dead may return to the world of the living, while the living may not walk out alive.",
+    genres: ["Mystery", "Horror", "Drama"],
+    director: "Kim Hee-won",
+    runtime: "8 Episodes",
+    rating: 9.7,
+    gallery: [
+      "images/gallery/lightshop2024-1.png",
+      "images/gallery/lightshop2024-2.png",
+      "images/gallery/lightshop2024-3.png",
+      "images/gallery/lightshop2024-4.png",
+      "images/gallery/lightshop2024-5.png",
+      "images/gallery/lightshop2024-6.png",
+      "images/gallery/lightshop2024-7.png",
+      "images/gallery/lightshop2024-8.png",
+      "images/gallery/lightshop2024-9.png"
+    ]
   }
 ];
