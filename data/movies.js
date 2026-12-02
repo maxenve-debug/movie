@@ -1228,5 +1228,31 @@ const movies = [
       "images/gallery/alive2020-8.png",
       "images/gallery/alive2020-9.png"
     ]
+  },
+  {
+    id: "strangers-from-hell",
+    title: "Strangers from Hell",
+    titleLogo: "images/logo/sfh2019.png",
+    language: "Korean",
+    year: 2019,
+    poster: "images/posters/sfh2019.png",
+    backdrop: "images/overlays/sfh2019.png",
+    themeColor: "#82644d",
+    synopsis: "A young man moves into a cheap apartment and must share the kitchen and bathroom with weird and suspicious residents.",
+    genres: ["Thriller", "Psychological Horror"],
+    director: "Lee Chang-hee",
+    runtime: "10 Episodes",
+    rating: 9.3,
+    gallery: [
+      "images/gallery/sfh2019-1.png",
+      "images/gallery/sfh2019-2.png",
+      "images/gallery/sfh2019-3.png",
+      "images/gallery/sfh2019-4.png",
+      "images/gallery/sfh2019-5.png",
+      "images/gallery/sfh2019-6.png",
+      "images/gallery/sfh2019-7.png",
+      "images/gallery/sfh2019-8.png",
+      "images/gallery/sfh2019-9.png"
+    ]
   }
 ];
