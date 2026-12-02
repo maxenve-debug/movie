@@ -1306,5 +1306,31 @@ const movies = [
       "images/gallery/lightshop2024-8.png",
       "images/gallery/lightshop2024-9.png"
     ]
+  },
+  {
+    id: "the-perks-of-being-a-wallflower",
+    title: "The Perks of Being a Wallflower",
+    titleLogo: "images/logo/tpobaw2012.png",
+    language: "English",
+    year: 2012,
+    poster: "images/posters/tpobaw2012.png",
+    backdrop: "images/overlays/tpobaw2012.png",
+    themeColor: "#6c676d",
+    synopsis: "Charlie, a 15-year-old introvert, enters high school and is nervous about his new life. When he befriends his seniors, he learns to cope with his friend's suicide and his tumultuous past.",
+    genres: ["Coming-of-Age", "Drama"],
+    director: "Stephen Chbosky",
+    runtime: "103 minutes",
+    rating: 7.9,
+    gallery: [
+      "images/gallery/tpobaw2012-1.png",
+      "images/gallery/tpobaw2012-2.png",
+      "images/gallery/tpobaw2012-3.png",
+      "images/gallery/tpobaw2012-4.png",
+      "images/gallery/tpobaw2012-5.png",
+      "images/gallery/tpobaw2012-6.png",
+      "images/gallery/tpobaw2012-7.png",
+      "images/gallery/tpobaw2012-8.png",
+      "images/gallery/tpobaw2012-9.png"
+    ]
   }
 ];
