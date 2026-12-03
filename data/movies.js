@@ -1384,5 +1384,31 @@ const movies = [
       "images/gallery/tua2019-8.png",
       "images/gallery/tua2019-9.png"
     ]
+  },
+  {
+    id: "the-residence",
+    title: "The Residence",
+    titleLogo: "images/logo/theresidence2025.png",
+    language: "English",
+    year: 2025,
+    poster: "images/posters/theresidence2025.png",
+    backdrop: "images/overlays/theresidence2025.png",
+    themeColor: "#3b535f",
+    synopsis: "A brilliant, eccentric detective must solve a murder in the White House residence — where the staff and guests at a state dinner are all suspects.",
+    genres: ["Crime", "Comedy"],
+    creator: "Paul William Davies",
+    runtime: "8 Episodes",
+    rating: 9.1,
+    gallery: [
+      "images/gallery/theresidence2025-1.png",
+      "images/gallery/theresidence2025-2.png",
+      "images/gallery/theresidence2025-3.png",
+      "images/gallery/theresidence2025-4.png",
+      "images/gallery/theresidence2025-5.png",
+      "images/gallery/theresidence2025-6.png",
+      "images/gallery/theresidence2025-7.png",
+      "images/gallery/theresidence2025-8.png",
+      "images/gallery/theresidence2025-9.png"
+    ]
   }
 ];
