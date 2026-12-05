@@ -1488,5 +1488,31 @@ const movies = [
       "images/gallery/itaewonclass2020-8.png",
       "images/gallery/itaewonclass2020-9.png"
     ]
+  },
+  {
+    id: "kotaro-lives-alone",
+    title: "Kotaro Lives Alone",
+    titleLogo: "images/logo/kla2022.png",
+    language: "Japanese",
+    year: 2022,
+    poster: "images/posters/kla2022.png",
+    backdrop: "images/overlays/kla2022.png",
+    themeColor: "#f4e1d1",
+    synopsis: "A kindergartener moves into a ramshackle apartment building all on his own, having fled an abusive father. He makes friends with a broke manga artist who lives nect door.",
+    genres: ["Slice-ofLife", "Comedy-Drama"],
+    director: "Mami Tsumura",
+    runtime: "10 Episodes",
+    rating: 8.3,
+    gallery: [
+      "images/gallery/kla2022-1.png",
+      "images/gallery/kla2022-2.png",
+      "images/gallery/kla2022-3.png",
+      "images/gallery/kla2022-4.png",
+      "images/gallery/kla2022-5.png",
+      "images/gallery/kla2022-6.png",
+      "images/gallery/kla2022-7.png",
+      "images/gallery/kla2022-8.png",
+      "images/gallery/kla2022-9.png"
+    ]
   }
 ];
