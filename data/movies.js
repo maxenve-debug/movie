@@ -1436,5 +1436,31 @@ const movies = [
       "images/gallery/ejenali2016-8.png",
       "images/gallery/ejenali2016-9.png"
     ]
+  },
+  {
+    id: "black-swan",
+    title: "Black Swan",
+    titleLogo: "images/logo/blackswan2010.png",
+    language: "English",
+    year: 2010,
+    poster: "images/posters/blackswan2010.png",
+    backdrop: "images/overlays/blackswan2010.png",
+    themeColor: "#04453f",
+    synopsis: "A committed dancer struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky’s “Swan Lake.”",
+    genres: ["Drama", "Thriller", "Horror"],
+    director: "Darren Aronofsky",
+    runtime: "108 minutes",
+    rating: 9.1,
+    gallery: [
+      "images/gallery/blackswan2010-1.png",
+      "images/gallery/blackswan2010-2.png",
+      "images/gallery/blackswan2010-3.png",
+      "images/gallery/blackswan2010-4.png",
+      "images/gallery/blackswan2010-5.png",
+      "images/gallery/blackswan2010-6.png",
+      "images/gallery/blackswan2010-7.png",
+      "images/gallery/blackswan2010-8.png",
+      "images/gallery/blackswan2010-9.png"
+    ]
   }
 ];
