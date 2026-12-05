@@ -1446,7 +1446,7 @@ const movies = [
     poster: "images/posters/blackswan2010.png",
     backdrop: "images/overlays/blackswan2010.png",
     themeColor: "#04453f",
-    synopsis: "A committed dancer struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky’s “Swan Lake.”",
+    synopsis: "A committed dancer struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky’s “Swan Lake.",
     genres: ["Drama", "Thriller", "Horror"],
     director: "Darren Aronofsky",
     runtime: "108 minutes",
@@ -1461,6 +1461,32 @@ const movies = [
       "images/gallery/blackswan2010-7.png",
       "images/gallery/blackswan2010-8.png",
       "images/gallery/blackswan2010-9.png"
+    ]
+  },
+  {
+    id: "itaewon-class",
+    title: "Itaewon Class",
+    titleLogo: "images/logo/itaewonclass2020.png",
+    language: "Korean",
+    year: 2020,
+    poster: "images/posters/itaewonclass2020.png",
+    backdrop: "images/overlays/itaewonclass2020.png",
+    themeColor: "#703357",
+    synopsis: "In a colorful Seoul neighborhood, an ex-con and his friends fight a mighty foe to make their ambitious dreams for their street bar a reality.",
+    genres: ["Drama", "Romance"],
+    director: "Kim Seong-yoon",
+    runtime: "16 Episodes",
+    rating: 8.0,
+    gallery: [
+      "images/gallery/itaewonclass2020-1.png",
+      "images/gallery/itaewonclass2020-2.png",
+      "images/gallery/itaewonclass2020-3.png",
+      "images/gallery/itaewonclass2020-4.png",
+      "images/gallery/itaewonclass2020-5.png",
+      "images/gallery/itaewonclass2020-6.png",
+      "images/gallery/itaewonclass2020-7.png",
+      "images/gallery/itaewonclass2020-8.png",
+      "images/gallery/itaewonclass2020-9.png"
     ]
   }
 ];
