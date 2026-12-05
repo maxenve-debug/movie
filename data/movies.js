@@ -1410,5 +1410,31 @@ const movies = [
       "images/gallery/theresidence2025-8.png",
       "images/gallery/theresidence2025-9.png"
     ]
+  },
+  {
+    id: "ejen-ali",
+    title: "Ejen Ali",
+    titleLogo: "images/logo/ejenali2016.png",
+    language: "Malay",
+    year: 2016,
+    poster: "images/posters/ejenali2016.png",
+    backdrop: "images/overlays/ejenali2016.png",
+    themeColor: "#30708b",
+    synopsis: "A boy accidentally becomes a MATA agent using the Infinity Retinal Intelligent System, controlled by neuro-signals, and his uncle, Bakar, joins M. A. T. A missions.",
+    genres: ["Action", "Spy-Fi"],
+    creator: "Muhammad Usamah Zaid Yasin",
+    runtime: "3 Seasons",
+    rating: 7.8,
+    gallery: [
+      "images/gallery/ejenali2016-1.png",
+      "images/gallery/ejenali2016-2.png",
+      "images/gallery/ejenali2016-3.png",
+      "images/gallery/ejenali2016-4.png",
+      "images/gallery/ejenali2016-5.png",
+      "images/gallery/ejenali2016-6.png",
+      "images/gallery/ejenali2016-7.png",
+      "images/gallery/ejenali2016-8.png",
+      "images/gallery/ejenali2016-9.png"
+    ]
   }
 ];
