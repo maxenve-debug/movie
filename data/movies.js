@@ -1446,7 +1446,7 @@ const movies = [
     poster: "images/posters/blackswan2010.png",
     backdrop: "images/overlays/blackswan2010.png",
     themeColor: "#04453f",
-    synopsis: "A committed dancer struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky’s 'Swan Lake'.",
+    synopsis: "A committed and perfectionist ballerina struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky’s “Swan Lake.”",
     genres: ["Drama", "Thriller", "Horror"],
     director: "Darren Aronofsky",
     runtime: "108 minutes",
