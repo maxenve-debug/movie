@@ -1499,7 +1499,7 @@ const movies = [
     backdrop: "images/overlays/kla2022.png",
     themeColor: "#d9ba8e",
     synopsis: "A kindergartener moves into a ramshackle apartment building all on his own, having fled an abusive father. He makes friends with a broke manga artist who lives next door.",
-    genres: ["Slice-ofLife", "Comedy-Drama"],
+    genres: ["Slice-of-Life", "Comedy-Drama"],
     director: "Mami Tsumura",
     runtime: "10 Episodes",
     rating: 8.3,
@@ -1513,6 +1513,32 @@ const movies = [
       "images/gallery/kla2022-7.png",
       "images/gallery/kla2022-8.png",
       "images/gallery/kla2022-9.png"
+    ]
+  },
+  {
+    id: "malbatt-misi-bakara",
+    title: "Malbatt: Misi Bakara",
+    titleLogo: "images/logo/mmb2023.png",
+    language: "Malay",
+    year: 2023,
+    poster: "images/posters/mmb2023.png",
+    backdrop: "images/overlays/mmb2023.png",
+    themeColor: "#665239",
+    synopsis: "The story of the 19th Battalion Malay Regiment, which was deployed as part of the United Nations peacekeeping force in 1993, and their mission to rescue the trapped American soldiers following the Black Hawk Down attack.",
+    genres: ["War", "Action"],
+    director: "Adrian Teh",
+    runtime: "131 minutes",
+    rating: 8.2,
+    gallery: [
+      "images/gallery/mmb2023-1.png",
+      "images/gallery/mmb2023-2.png",
+      "images/gallery/mmb2023-3.png",
+      "images/gallery/mmb2023-4.png",
+      "images/gallery/mmb2023-5.png",
+      "images/gallery/mmb2023-6.png",
+      "images/gallery/mmb2023-7.png",
+      "images/gallery/mmb2023-8.png",
+      "images/gallery/mmb2023-9.png"
     ]
   }
 ];
