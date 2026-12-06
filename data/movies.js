@@ -1540,5 +1540,31 @@ const movies = [
       "images/gallery/mmb2023-8.png",
       "images/gallery/mmb2023-9.png"
     ]
+  },
+  {
+    id: "the-willoughbys",
+    title: "The Willoughbys",
+    titleLogo: "images/logo/thewilloughbys2020.png",
+    language: "English",
+    year: 2020,
+    poster: "images/posters/thewilloughbys2020.png",
+    backdrop: "images/overlays/thewilloughbys2020.png",
+    themeColor: "#7a0237",
+    synopsis: "When the four Willoughby children are abandoned by their selfish parents, they must learn how to adapt their Old-Fashioned values to the contemporary world in order to create something new: The Modern Family.",
+    genres: ["Family", "Adventure", "Black Comedy"],
+    director: "Kris Pearn",
+    runtime: "92 minutes",
+    rating: 9.1,
+    gallery: [
+      "images/gallery/thewilloughbys2020-1.png",
+      "images/gallery/thewilloughbys2020-2.png",
+      "images/gallery/thewilloughbys2020-3.png",
+      "images/gallery/thewilloughbys2020-4.png",
+      "images/gallery/thewilloughbys2020-5.png",
+      "images/gallery/thewilloughbys2020-6.png",
+      "images/gallery/thewilloughbys2020-7.png",
+      "images/gallery/thewilloughbys2020-8.png",
+      "images/gallery/thewilloughbys2020-9.png"
+    ]
   }
 ];
