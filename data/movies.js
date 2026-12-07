@@ -1566,5 +1566,31 @@ const movies = [
       "images/gallery/thewilloughbys2020-8.png",
       "images/gallery/thewilloughbys2020-9.png"
     ]
+  },
+  {
+    id: "final-destination-2",
+    title: "Final Destination 2",
+    titleLogo: "images/logo/finaldestination22003.png",
+    language: "English",
+    year: 2003,
+    poster: "images/posters/finaldestination22003.png",
+    backdrop: "images/overlays/finaldestination22003.png",
+    themeColor: "#1a4e5e",
+    synopsis: "When Kimberly has a violent premonition of a highway pileup she blocks the freeway, keeping a few others meant to die, safe…Or are they? The survivors mysteriously start dying and it’s up to Kimberly to stop it before she’s next.",
+    genres: ["Mystery", "Horror"],
+    director: "David R. Ellis",
+    runtime: "90 minutes",
+    rating: 6.7,
+    gallery: [
+      "images/gallery/finaldestination22003-1.png",
+      "images/gallery/finaldestination22003-2.png",
+      "images/gallery/finaldestination22003-3.png",
+      "images/gallery/finaldestination22003-4.png",
+      "images/gallery/finaldestination22003-5.png",
+      "images/gallery/finaldestination22003-6.png",
+      "images/gallery/finaldestination22003-7.png",
+      "images/gallery/finaldestination22003-8.png",
+      "images/gallery/finaldestination22003-9.png"
+    ]
   }
 ];
