@@ -1592,5 +1592,31 @@ const movies = [
       "images/gallery/finaldestination22003-8.png",
       "images/gallery/finaldestination22003-9.png"
     ]
+  },
+  {
+    id: "stand-by-me",
+    title: "Stand by Me",
+    titleLogo: "images/logo/standbyme1986.png",
+    language: "English",
+    year: 1986,
+    poster: "images/posters/standbyme1986.png",
+    backdrop: "images/overlays/standbyme1986.png",
+    themeColor: "#4c7c87",
+    synopsis: "After learning that a boy their age has been accidentally killed near their rural homes, four boys decide to go see the body. Gordie, Vern, Chris, and Teddy encounter a mean junk man and a marsh full of leeches, but they also learn more about one another and their very different home lives. Just a lark at first, the boys’ adventure evolves into a defining event in their lives.",
+    genres: ["Coming-of-Age", "Drama"],
+    director: "Rob Reiner",
+    runtime: "89 minutes",
+    rating: 8.9,
+    gallery: [
+      "images/gallery/standbyme1986-1.png",
+      "images/gallery/standbyme1986-2.png",
+      "images/gallery/standbyme1986-3.png",
+      "images/gallery/standbyme1986-4.png",
+      "images/gallery/standbyme1986-5.png",
+      "images/gallery/standbyme1986-6.png",
+      "images/gallery/standbyme1986-7.png",
+      "images/gallery/standbyme1986-8.png",
+      "images/gallery/standbyme1986-9.png"
+    ]
   }
 ];
