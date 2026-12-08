@@ -1618,5 +1618,31 @@ const movies = [
       "images/gallery/standbyme1986-8.png",
       "images/gallery/standbyme1986-9.png"
     ]
+  },
+  {
+    id: "ocean-waves",
+    title: "Ocean Waves",
+    titleLogo: "images/logo/oceanwaves1993.png",
+    language: "Japanese",
+    year: 1993,
+    poster: "images/posters/oceanwaves1993.png",
+    backdrop: "images/overlays/oceanwaves1993.png",
+    themeColor: "#50737a",
+    synopsis: "At Kichijōji Station, Tokyo, Taku Morisaki glimpses a familiar woman on the platform opposite boarding a train. Later, her photo falls from a shelf as he exits his apartment before flying to Kōchi Prefecture. Picking it up, he looks at it briefly before leaving. As the aeroplane takes off, he narrates the events that brought her into his life.",
+    genres: ["Coming-of-Age", "Drama"],
+    director: "Tomomi Mochizuki",
+    runtime: "72 minutes",
+    rating: 6.1,
+    gallery: [
+      "images/gallery/oceanwaves1993-1.png",
+      "images/gallery/oceanwaves1993-2.png",
+      "images/gallery/oceanwaves1993-3.png",
+      "images/gallery/oceanwaves1993-4.png",
+      "images/gallery/oceanwaves1993-5.png",
+      "images/gallery/oceanwaves1993-6.png",
+      "images/gallery/oceanwaves1993-7.png",
+      "images/gallery/oceanwaves1993-8.png",
+      "images/gallery/oceanwaves1993-9.png"
+    ]
   }
 ];
