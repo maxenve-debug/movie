@@ -14,19 +14,19 @@
 @font-face {
   font-family: 'MySecondDaFontLogo';
   /* '../' steps out of the css folder, then we enter the fonts folder */
-  src: url('../fonts/throwupz.ttf') format('truetype'); 
+  src: url('../fonts/QUARTZO ∏ PERSONAL USE ONLY.ttf') format('truetype'); 
   font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
 
 :root {
-  --bg: #0f0f0f;
+  --bg: #261516;
   --bg-card: #141414;
   --bg-hover: #1f1f1f;
-  --text: #ea4b8d;
-  --text-muted: #b3b3b3;
-  --accent: #ffe962;
+  --text: #751e25;
+  --text-muted: #9d8794;
+  --accent: #751e25;
   --accent-hover: #f40612;
   --radius: 6px;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
@@ -146,7 +146,7 @@ img {
   font-size: 1.2rem;
   font-weight: 600;
   letter-spacing: 0.3px;
-  color: #6da5a6;
+  color: #b03d47;
 }
 
 .year-count {
@@ -246,7 +246,7 @@ img {
   overflow: hidden;
   text-overflow: ellipsis;
   margin-bottom: 2px;
-  color: #f2a875;
+  color: #b03d47;
 }
 
 .movie-card .meta {
@@ -257,7 +257,7 @@ img {
 }
 
 .movie-card .rating {
-  color: #46d369;
+  color: #58434c;
   font-weight: 600;
 }
 
