@@ -14,7 +14,7 @@
 @font-face {
   font-family: 'MySecondDaFontLogo';
   /* '../' steps out of the css folder, then we enter the fonts folder */
-  src: url('../fonts/Oregano.otf') format('truetype'); 
+  src: url('../fonts/throwupz.ttf') format('truetype'); 
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -24,9 +24,9 @@
   --bg: #0f0f0f;
   --bg-card: #141414;
   --bg-hover: #1f1f1f;
-  --text: #e2837d;
+  --text: #ea4b8d;
   --text-muted: #b3b3b3;
-  --accent: #fadada;
+  --accent: #ffe962;
   --accent-hover: #f40612;
   --radius: 6px;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
