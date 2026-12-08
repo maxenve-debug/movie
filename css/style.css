@@ -21,12 +21,12 @@
 }
 
 :root {
-  --bg: #261516;
-  --bg-card: #141414;
-  --bg-hover: #1f1f1f;
-  --text: #751e25;
-  --text-muted: #9d8794;
-  --accent: #751e25;
+  --bg: #a3a380;
+  --bg-card: #d7ce93;
+  --bg-hover: #efebce;
+  --text: #bb8588;
+  --text-muted: #d8a48f;
+  --accent: #bb8588;
   --accent-hover: #f40612;
   --radius: 6px;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
@@ -146,7 +146,7 @@ img {
   font-size: 1.2rem;
   font-weight: 600;
   letter-spacing: 0.3px;
-  color: #b03d47;
+  color: #d8a48f;
 }
 
 .year-count {
@@ -246,7 +246,7 @@ img {
   overflow: hidden;
   text-overflow: ellipsis;
   margin-bottom: 2px;
-  color: #b03d47;
+  color: #efebce;
 }
 
 .movie-card .meta {
@@ -257,7 +257,7 @@ img {
 }
 
 .movie-card .rating {
-  color: #58434c;
+  color: #dfef00;
   font-weight: 600;
 }
 
