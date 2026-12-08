@@ -245,6 +245,7 @@ img {
   overflow: hidden;
   text-overflow: ellipsis;
   margin-bottom: 2px;
+  color: #f2a875;
 }
 
 .movie-card .meta {
