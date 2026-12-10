@@ -21,10 +21,10 @@
 }
 
 :root {
-  --bg: #ffcd6c;
-  --bg-card: #3d311a;
+  --bg: #51121a;
+  --bg-card: #a4b9ce;
   --bg-hover: #3d311a;
-  --text: #d8631f;
+  --text: #a4b9ce;
   --text-muted: #90c1de;
   --accent: #d14032;
   --accent-hover: #f40612;
@@ -45,7 +45,7 @@ html {
 
 body {
   font-family: "Gill Sans", sans-serif;
-  background-color: var(--theme-color, #ffcd6c);
+  background-color: var(--theme-color, #51121a);
   color: var(--text);
   line-height: 1.5;
   min-height: 100vh;
@@ -80,7 +80,7 @@ img {
   font-size: 4.6rem;
   font-weight: 700;
   letter-spacing: -0.5px;
-  color: var(--accent);
+  color: var(--text);
 }
 
 .logo span {
@@ -111,7 +111,7 @@ img {
 }
 
 .search-box input::placeholder {
-  color: var(--text-muted);
+  color: var(--text);
 }
 
 .search-box::before {
@@ -120,7 +120,7 @@ img {
   left: 12px;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--text-muted);
+  color: var(--text);
   font-size: 1rem;
 }
 
@@ -146,12 +146,12 @@ img {
   font-size: 1.2rem;
   font-weight: 600;
   letter-spacing: 0.3px;
-  color: #90c1de;
+  color: var(--text);
 }
 
 .year-count {
   font-size: 0.87rem;
-  color: var(--accent);
+  color: var(--text);
   font-weight: 400;
 }
 
@@ -246,18 +246,18 @@ img {
   overflow: hidden;
   text-overflow: ellipsis;
   margin-bottom: 2px;
-  color: #efebce;
+  color: var(--text);
 }
 
 .movie-card .meta {
   font-size: 0.85rem;
-  color: var(--text-muted);
+  color: #f1e2cf;
   display: flex;
   gap: 8px;
 }
 
 .movie-card .rating {
-  color: #99a30d;
+  color: #f1e2cf;
   font-weight: 600;
 }
 
